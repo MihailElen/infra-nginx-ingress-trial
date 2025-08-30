@@ -1,0 +1,15 @@
+
+ingress-nginx:
+  controller:
+
+    service:
+      type: LoadBalancer
+
+    ingressClass: "nginx-trial"
+
+    ingressClassResource:
+      enabled: true
+      default: false
+      name: nginx-trial
+
+    watchIngressWithoutClass: false
